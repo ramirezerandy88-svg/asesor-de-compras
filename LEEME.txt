@@ -1,0 +1,29 @@
+ASESOR DE COMPRAS  ·  Amazon México + tiendas de México (Google Shopping)
+=====================================================
+
+INSTALAR (una sola vez)
+ 1. Instala Python 3.10 o superior (python.org; marca "Add to PATH") y Ollama (ollama.com).
+ 2. En esta carpeta, abre una terminal y ejecuta:
+        python -m venv .venv
+        .venv\Scripts\activate          (Mac/Linux: source .venv/bin/activate)
+        pip install -r requirements.txt
+        ollama pull qwen2.5:7b
+ 3. Ejecuta:   python agente_compras.py
+    La primera vez te pide tu RapidAPI key y tu Gmail (con su contraseña de aplicación)
+    y los guarda en un archivo .env. No necesitas crearlo a mano.
+
+COMANDOS
+ python agente_compras.py                         chat con el asesor en la consola
+ python agente_compras.py --web                   chat en el navegador (abre http://127.0.0.1:8000)
+ python agente_compras.py --seguimiento           revisa precios de favoritos y avisa por correo
+ python agente_compras.py --enviar-historial      te manda tu historial por correo
+ python agente_compras.py --probar-aviso          correo de prueba
+ python agente_compras.py --diagnostico           prueba cada API y muestra el motivo exacto de un error (403, 429...)
+ python agente_compras.py --configurar-correo     cambia tu Gmail o tu contraseña de aplicación
+
+CARPETAS Y ARCHIVOS
+ agente_compras.py   lo único que ejecutas
+ asesor/             el código, dividido por tema (config, tiendas, favoritos, avisos, ...)
+ .env                tus claves (se crea solo; NO lo compartas)
+ *.db                tu base de datos de favoritos e historial
+ reportes/           páginas visuales del historial

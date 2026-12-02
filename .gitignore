@@ -1,0 +1,21 @@
+# ---- Claves y configuración personal (NUNCA se suben) ----
+.env
+env
+.env.txt
+
+# ---- Datos personales: base de datos e historial generado ----
+*.db
+*.db-journal
+reportes/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- Sistema y editores ----
+.claude/
+.vscode/
+.idea/
+.DS_Store
