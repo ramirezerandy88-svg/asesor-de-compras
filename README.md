@@ -14,6 +14,7 @@
 
 <p>
   <a href="#descripción-del-agente">Descripción</a> ·
+  <a href="#demostración">Demostración</a> ·
   <a href="#herramientas">Herramientas</a> ·
   <a href="#diagrama-de-flujo-general">Diagrama de flujo</a> ·
   <a href="#instalación">Instalación</a> ·
@@ -53,12 +54,23 @@ Es un agente porque **decide por sí mismo qué herramienta usar** en cada mensa
 
 Categorías con reglas propias: audífonos, laptops, celulares, sillas y teclados. Cualquier otro producto también funciona: la búsqueda sale de lo que escribas.
 
-### Cómo se ve
+## Demostración
 
+<div align="center">
+  <a href="https://youtu.be/obHHB-hVIAM">
+    <img src="https://img.youtube.com/vi/obHHB-hVIAM/maxresdefault.jpg" alt="Video de demostración del Asesor de compras" width="760">
+  </a>
+  <br><sub><b><a href="https://youtu.be/obHHB-hVIAM">Ver el video de demostración en YouTube</a></b> (2:09): el agente funcionando en el chat web.</sub>
+</div>
+
+<details>
+<summary><b>Captura del chat web</b></summary>
+<br>
 <div align="center">
   <img src="docs/captura-chat.png" alt="Chat web del asesor recomendando audífonos para correr" width="760">
   <br><sub>Búsqueda real en el chat web (<code>python agente_compras.py --web</code>).</sub>
 </div>
+</details>
 
 ## Herramientas
 
